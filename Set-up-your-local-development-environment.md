@@ -1,6 +1,6 @@
 ### Download and install git
    * [Download and Install Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) | [Mac](https://git-scm.com/download/mac) | [Windows](https://git-scm.com/download/win)
-   * Open up terminal or the console on your computer. Navigate to where you would like to store your code.
+   * Open up terminal or the console on your computer. Navigate to where you would like to store your code and clone (download) the code from this repository. _Be mindful of spaces._
 
 ```
 cd <directory where you want to keep your code>
