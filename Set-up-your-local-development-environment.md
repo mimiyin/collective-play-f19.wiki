@@ -8,7 +8,8 @@ In the following tutorial we will create a `gitroot` directory right inside your
    * Open up terminal or the console on your computer.
 
 ```
-mkdir gitroot // Create a directory called gitroot
+# Create a directory called gitroot
+mkdir gitroot 
 cd gitroot
 git clone <git url for this repository> // A new directory for this repo will be created.
 cd collective-play-f19 // Use TAB to auto-complete
