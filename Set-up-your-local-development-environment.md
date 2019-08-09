@@ -33,12 +33,12 @@ cd ~/gitroot/collective-play-f19
 cd <into one of the sub-folders>
 cd <into another level of sub-folder>
 ```
-   * To see what files are inside, do you see something called server.js?
+   * To see what files are inside. (ls means list).
 
 ```
 ls 
 ```
-   * To run the server
+   * Do you see something called server.js? Run it!
 
 ```
 node server.js 
