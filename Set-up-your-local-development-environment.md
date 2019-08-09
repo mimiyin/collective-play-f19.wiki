@@ -49,11 +49,11 @@ node server.js
 ### Setting up your own code
    * Create a directory inside `gitroot` for your own code
    * Copy over `package.json` from `collective-play-f19`
-   * Open up terminal
+   * Open up terminal and install the node modules for your code.
 
 ```
 cd <into your newly created directory>
-npm install //Install node modules for your code
+npm install
 ```
    * If you would like to push your code up to github.com as well, [follow these instructions](https://help.github.com/en/articles/adding-an-existing-project-to-github-using-the-command-line)
 
