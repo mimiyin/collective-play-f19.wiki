@@ -4,7 +4,6 @@
 
 `
 cd <directory where you want to keep your code>
-
 git clone <git url for this repository>
 `
  
