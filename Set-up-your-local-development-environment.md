@@ -6,21 +6,23 @@
 In the following tutorial we will create a `gitroot` directory right inside your home directory where all of your git repositories will live. Then we will clone this repository into gitroot as well as install all of the node packages you will need to run the examples. (Skip any steps you have already done.)
 
    * Open up terminal or the console on your computer.
-   * Create a directory called gitroot
+   * Create a directory called gitroot and change directory into it
 
 ```
 mkdir gitroot 
 cd gitroot
+```
+   * Clone the repository for this class into gitroot. A new directory for this repo will be created. Go in it.
+
+```
 git clone <git url for this repository>
-```
-
-   * A new directory for this repo will be created.
-
-```
 cd collective-play-f19 
-npm install 
 ```
    * Install node packages you will need as specified in package.json.
+
+```
+npm install 
+```
    * **Do not edit** the code in this repository. This is example code I am providing. Editing this code directly will make it difficult for you to receive updates to the code. You need to create a separate repository for your code.
 
 ### Try running one of the examples
