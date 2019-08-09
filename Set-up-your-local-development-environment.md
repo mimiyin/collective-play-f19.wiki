@@ -38,7 +38,7 @@ cd <into another level of sub-folder>
 ```
 ls 
 ```
-   * Do you see something called server.js? Run it!
+   * Do you see something called `server.js`? Run it!
 
 ```
 node server.js 
