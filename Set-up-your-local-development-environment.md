@@ -1,11 +1,13 @@
-### Download and install git
-   * [Download and Install Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) | [Mac](https://git-scm.com/download/mac) | [Windows](https://git-scm.com/download/win)
+### Download and Install Git | [Link](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) | [Mac](https://git-scm.com/download/mac) | [Windows](https://git-scm.com/download/win)
+
+### Get the code for this class
    * Open up terminal or the console on your computer. Navigate to where you would like to store your code and clone (download) the code from this repository. _Be mindful of spaces._
 
 ```
 cd <directory where you want to keep your code>
 git clone <git url for this repository>
 ```
+### Download and install node server | [Link](https://nodejs.org/en/)
  
 
 ### Set-up your code editor
