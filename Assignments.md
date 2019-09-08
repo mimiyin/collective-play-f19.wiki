@@ -2,3 +2,4 @@
 Please post your glitch project here:
    * Name, [Title of Sketch](URL)
    * Xiaoshi Liang, [top down shooter](https://glitch.com/~cp-01-p5-sketch)
+   * Wuji [Drum and kick music machine](https://glitch.com/~motley-cardigan)
