@@ -1,3 +1,4 @@
 # Week 1
 Please post your glitch project here:
    * Name, [Title of Sketch](URL)
+   * Xiaoshi Liang, [top down shooter](https://glitch.com/~cp-01-p5-sketch)
