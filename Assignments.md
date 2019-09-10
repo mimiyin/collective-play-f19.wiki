@@ -7,3 +7,4 @@ Please post your glitch project here:
    * Robert [MazeGenerator](https://glitch.com/~leaf-iris)
    * Peiling [how-to-draw](https://glitch.com/~how-to-draw)
 * Ethan [Circular Patterns](https://glitch.com/~ink-millennium)
+* Zoe, [Tea Light](https://glitch.com/~tea-light)
