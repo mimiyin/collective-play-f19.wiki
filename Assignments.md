@@ -6,3 +6,4 @@ Please post your glitch project here:
    * Ruyi [FunnyMirror](https://glitch.com/~collectiveplay-week1hw)
    * Robert [MazeGenerator](https://glitch.com/~leaf-iris)
    * Peiling [how-to-draw](https://glitch.com/~how-to-draw)
+* Ethan [Circular Patterns](https://glitch.com/~ink-millennium)
