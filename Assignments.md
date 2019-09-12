@@ -5,6 +5,7 @@ Please post your sockets glitch project here:
    * Andri Kumar, [LeftRightArrow](https://glitch.com/~9-11collectiveplay)
    * Robert, [Two_Person](https://glitch.com/~two-person)
    * Wuji, [Space inavder with 3 difficulties and bgms!](https://glitch.com/~silk-orbit)
+   * james, [feel the beat](https://glitch.com/~feel-the-beat)
 
 
 # Week 1
