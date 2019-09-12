@@ -13,7 +13,7 @@ Please post your sockets glitch project here:
    * Zoe, [Shared Typewriter](https://glitch.com/~shared-typewriter)
    * Lilian, [Wiggly Brush kind of](https://glitch.com/~lean-oviraptor)
 * Ethan, [Rock, Paper, Scissors ML](https://glitch.com/~rockpaperscissors-ml)
-* Vince, [Moving Block](https://eight-mandible.glitch.me/)
+* Vince, [Moving Block](https://moving-block.glitch.me/)
 * Abby, [Up or Down](https://glitch.com/~collplay-912)
 
 
@@ -30,4 +30,4 @@ Please post your glitch project here:
    * Abby, [Bouncing Ball](https://glitch.com/~collplay-p5example)
    * Andri, [Sun Rise](https://glitch.com/~flying-princess)
    * Lilian, [Wiggly Brush](https://glitch.com/~west-sparrow)
-   * Vince, [Rotating Lines](https://glitch.com/~collective-play-glitch-example)
+   * Vince, [Patternizing the Lines](https://patternizing-the-lines.glitch.me/)
