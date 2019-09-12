@@ -7,6 +7,7 @@ Please post your sockets glitch project here:
    * Wuji, [Space inavder with 3 difficulties and bgms!](https://glitch.com/~silk-orbit)
    * james, [feel the beat](https://glitch.com/~feel-the-beat)
    * Zoe, [Shared Typewriter](https://glitch.com/~shared-typewriter)
+   * Lilian, [Wiggly Brush kind of](https://glitch.com/~lean-oviraptor)
 
 # Week 1
 Please post your glitch project here:
