@@ -8,7 +8,7 @@ Please post your sockets glitch project here:
    * james, [feel the beat](https://glitch.com/~feel-the-beat)
    * Zoe, [Shared Typewriter](https://glitch.com/~shared-typewriter)
    * Lilian, [Wiggly Brush kind of](https://glitch.com/~lean-oviraptor)
-* Ethan, [Rock, Paper, Scissors ML](https://rockpaperscissors-ml.glitch.me)
+* Ethan, [Rock, Paper, Scissors ML](https://glitch.com/~rockpaperscissors-ml)
 * Vince, [Moving Block](https://eight-mandible.glitch.me/)
 * Abby, [Up or Down](https://glitch.com/~collplay-912)
 
