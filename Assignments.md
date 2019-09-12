@@ -6,7 +6,7 @@ Please post your sockets glitch project here:
    * Robert, [Two_Person](https://glitch.com/~two-person)
    * Wuji, [Space inavder with 3 difficulties and bgms!](https://glitch.com/~silk-orbit)
    * james, [feel the beat](https://glitch.com/~feel-the-beat)
-   * Zoe, [A Shared Doc](https://glitch.com/~a-shared-doc)
+   * Zoe, [Shared Typewriter](https://glitch.com/~shared-typewriter)
 
 # Week 1
 Please post your glitch project here:
