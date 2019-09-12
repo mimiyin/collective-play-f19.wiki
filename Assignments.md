@@ -17,3 +17,4 @@ Please post your glitch project here:
    * Abby, [Bouncing Ball](https://glitch.com/~collplay-p5example)
    * Andri, [Sun Rise](https://glitch.com/~flying-princess)
    * Lilian, [Wiggly Brush](https://glitch.com/~west-sparrow)
+   * Vince, [Rotating Lines](https://glitch.com/~collective-play-glitch-example)
