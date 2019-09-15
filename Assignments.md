@@ -1,7 +1,7 @@
 # Week 2 Class 2
 Please post your sockets glitch project here:
    * Name, [Title of Sketch](URL)
-   * Wuji, [I added multiple player but no shooting just image](https://glitch.com/~serious-garment)
+   * Wuji, [I added multiple player but no shooting just moving](https://glitch.com/~serious-garment)
 
 # Week 2 Class 1
 Please post your sockets glitch project here:
