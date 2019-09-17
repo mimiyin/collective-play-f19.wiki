@@ -7,7 +7,7 @@ Please post your sockets glitch project here:
    * Michael, [Visit me on a couple phones!](https://sumptuous-pram.glitch.me/)
    * Carolyn, [Whiteboard](https://glitch.com/~9-18-assignment)
    * james, [feel the beat 2](https://glitch.com/~feel-the-beat-2)
-   * Peiling, [draw-more](https://draw-more.glitch.me)
+   * Peiling, [draw-more](https://glitch.com/edit/#!/draw-more)
 
 # Week 2 Class 1
 Please post your sockets glitch project here:
