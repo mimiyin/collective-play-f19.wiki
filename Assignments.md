@@ -3,6 +3,7 @@ Please post your sockets glitch project here:
    * Name, [Title of Sketch](URL)
    * Wuji, [I added multiple player but no shooting just moving](https://glitch.com/~serious-garment)
    * Robert, [I tried](https://glitch.com/~two-person)
+ * Andri, [BrokenCurrently](https://glitch.com/edit/#!/join/e3c5ca44-41f7-4387-8270-c342294db9a5)
 
 # Week 2 Class 1
 Please post your sockets glitch project here:
