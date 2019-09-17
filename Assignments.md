@@ -3,7 +3,7 @@ Please post your sockets glitch project here:
    * Name, [Title of Sketch](URL)
    * Wuji, [I added multiple player but no shooting just moving](https://glitch.com/~serious-garment)
    * Robert, [I tried](https://glitch.com/~two-person)
-   * Andri, [BrokenCurrently](https://glitch.com/edit/#!/join/e3c5ca44-41f7-4387-8270-c342294db9a5)
+   * Andri, [Fixed](https://glitch.com/edit/#!/join/edf0e2fc-04de-49e5-aa95-0c287d6a16f9)
    * Michael, [Visit me on a couple phones!](https://sumptuous-pram.glitch.me/)
    * Carolyn, [Whiteboard](https://glitch.com/~9-18-assignment)
    * james, [feel the beat 2](https://glitch.com/~feel-the-beat-2)
