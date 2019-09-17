@@ -1,3 +1,7 @@
+# Week 3 Class 1
+Please post your project here:
+   * Name, [Title of Sketch](URL)
+
 # Week 2 Class 2
 Please post your sockets glitch project here:
    * Name, [Title of Sketch](URL)
