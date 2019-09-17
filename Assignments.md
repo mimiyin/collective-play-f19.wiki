@@ -18,6 +18,7 @@ Please post your sockets glitch project here:
 * Ethan, [Rock, Paper, Scissors ML](https://glitch.com/~rockpaperscissors-ml)
 * Vince, [Moving Block](https://moving-block.glitch.me/)
 * Abby, [Up or Down](https://glitch.com/~collplay-912)
+* Ruyi, [Drag and Draw Together](https://glitch.com/~collectiveplay-hw2)
 
 
 # Week 1
