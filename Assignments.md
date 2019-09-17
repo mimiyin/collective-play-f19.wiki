@@ -5,7 +5,7 @@ Please post your sockets glitch project here:
    * Robert, [I tried](https://glitch.com/~two-person)
    * Andri, [BrokenCurrently](https://glitch.com/edit/#!/join/e3c5ca44-41f7-4387-8270-c342294db9a5)
    * Michael, [Visit me on a couple phones!](https://sumptuous-pram.glitch.me/)
-   * Carolyn, (https://glitch.com/~9-18-assignment)
+   * Carolyn, [Whiteboard](https://glitch.com/~9-18-assignment)
 
 # Week 2 Class 1
 Please post your sockets glitch project here:
