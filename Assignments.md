@@ -9,6 +9,7 @@ Please post your sockets glitch project here:
    * james, [feel the beat 2](https://glitch.com/~feel-the-beat-2)
    * Peiling, [draw-more](https://glitch.com/edit/#!/draw-more)
 * Ethan, [Added user tracking but ML model still doesn't load on Glitch](https://glitch.com/~rockpaperscissors-ml)
+* Vince, [moving-block-2](https://glitch.com/~moving-block-2)
 
 # Week 2 Class 1
 Please post your sockets glitch project here:
