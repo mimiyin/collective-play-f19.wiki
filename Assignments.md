@@ -7,6 +7,7 @@ Please post your sockets glitch project here:
    * Michael, [Visit me on a couple phones!](https://sumptuous-pram.glitch.me/)
    * Carolyn, [Whiteboard](https://glitch.com/~9-18-assignment)
    * james, [feel the beat 2](https://glitch.com/~feel-the-beat-2)
+   * Peiling, [draw-more](https://draw-more.glitch.me)
 
 # Week 2 Class 1
 Please post your sockets glitch project here:
@@ -18,10 +19,10 @@ Please post your sockets glitch project here:
    * james, [feel the beat](https://glitch.com/~feel-the-beat)
    * Zoe, [Shared Typewriter](https://glitch.com/~shared-typewriter)
    * Lilian, [Wiggly Brush kind of](https://glitch.com/~lean-oviraptor)
-* Ethan, [Rock, Paper, Scissors ML](https://glitch.com/~rockpaperscissors-ml)
-* Vince, [Moving Block](https://moving-block.glitch.me/)
-* Abby, [Up or Down](https://glitch.com/~collplay-912)
-* Ruyi, [Drag and Draw Together](https://glitch.com/~collectiveplay-hw2)
+   * Ethan, [Rock, Paper, Scissors ML](https://glitch.com/~rockpaperscissors-ml)
+   * Vince, [Moving Block](https://moving-block.glitch.me/)
+   * Abby, [Up or Down](https://glitch.com/~collplay-912)
+   * Ruyi, [Drag and Draw Together](https://glitch.com/~collectiveplay-hw2)
 
 
 # Week 1
