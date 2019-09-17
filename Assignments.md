@@ -10,6 +10,7 @@ Please post your sockets glitch project here:
    * Peiling, [draw-more](https://glitch.com/edit/#!/draw-more)
 * Ethan, [Added user tracking but ML model still doesn't load on Glitch](https://glitch.com/~rockpaperscissors-ml)
 * Vince, [moving-block-2](https://glitch.com/~moving-block-2)
+* Lilian, [drawing](https://glitch.com/~educated-hickory)
 
 # Week 2 Class 1
 Please post your sockets glitch project here:
