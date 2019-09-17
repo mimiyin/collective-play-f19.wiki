@@ -6,6 +6,7 @@ Please post your sockets glitch project here:
    * Andri, [BrokenCurrently](https://glitch.com/edit/#!/join/e3c5ca44-41f7-4387-8270-c342294db9a5)
    * Michael, [Visit me on a couple phones!](https://sumptuous-pram.glitch.me/)
    * Carolyn, [Whiteboard](https://glitch.com/~9-18-assignment)
+   * james, [feel the beat 2](https://glitch.com/~feel-the-beat-2)
 
 # Week 2 Class 1
 Please post your sockets glitch project here:
