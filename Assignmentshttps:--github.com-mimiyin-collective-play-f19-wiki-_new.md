@@ -2,7 +2,7 @@
 Please post your project here:
    * Name, [Title of Sketch](URL)
 * Vince, [Expressive Circle](https://expressive-circle.glitch.me) (using mobile sensors)
-   * Abby,[noise](https://editor.p5js.org/ara526/full/J58YILYpg)
+* Abby,[noise](https://editor.p5js.org/ara526/full/J58YILYpg)
 
 # Week 2 Class 2
 Please post your sockets glitch project here:
