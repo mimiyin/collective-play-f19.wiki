@@ -13,6 +13,8 @@ Please post your project here:
    * Lilian, [yell as loud as you can](https://editor.p5js.org/ly1210/sketches/xzZCBpXa8)
    * Robert, [the speaker makes a difference](https://editor.p5js.org/zy1133/full/bjPaqIXI4)
    * Andri, [mouseClick](https://editor.p5js.org/andrikumar/sketches/romg_JikY)
+   * Wuji, [motion detect on phone](https://glitch.com/~suave-balaur)
+
 
 
 # Week 2 Class 2
