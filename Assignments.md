@@ -5,6 +5,7 @@ Please post your project here:
 * Abby,[noise](https://editor.p5js.org/ara526/full/J58YILYpg)
 * Ruyi,[HAHAHA](https://editor.p5js.org/Ruyi_Chen/sketches/KL2k6nTiS)
 * james, [focus drawn](https://editor.p5js.org/carrefinho/sketches/aKdZEJKty)
+* Michael, [Velocity Circles](https://collective-play-3-1.glitch.me/)
 
 # Week 2 Class 2
 Please post your sockets glitch project here:
