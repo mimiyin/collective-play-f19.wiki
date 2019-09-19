@@ -2,7 +2,7 @@
 Please post your project here:
    * Name, [Title of Sketch](URL)
    * Vince, [Expressive Circle](https://expressive-circle.glitch.me) (using mobile sensors)
-   * Abby,[noise](https://editor.p5js.org/ara526/full/J58YILYpg)
+   * Abby,[noise](https://editor.p5js.org/ara526/sketches/J58YILYpg)
    * Ruyi,[HAHAHA](https://editor.p5js.org/Ruyi_Chen/sketches/KL2k6nTiS)
    * james, [focus drawn](https://editor.p5js.org/carrefinho/sketches/aKdZEJKty)
    * Michael, [Velocity Circles](https://collective-play-3-1.glitch.me/)
