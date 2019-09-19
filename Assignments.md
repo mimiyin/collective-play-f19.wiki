@@ -4,6 +4,7 @@ Please post your project here:
 * Vince, [Expressive Circle](https://expressive-circle.glitch.me) (using mobile sensors)
 * Abby,[noise](https://editor.p5js.org/ara526/full/J58YILYpg)
 * Ruyi,[HAHAHA](https://editor.p5js.org/Ruyi_Chen/sketches/KL2k6nTiS)
+* james, [focus drawn](https://editor.p5js.org/carrefinho/sketches/aKdZEJKty)
 
 # Week 2 Class 2
 Please post your sockets glitch project here:
