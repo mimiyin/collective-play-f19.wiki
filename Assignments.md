@@ -1,11 +1,12 @@
 # Week 3 Class 1
 Please post your project here:
    * Name, [Title of Sketch](URL)
-* Vince, [Expressive Circle](https://expressive-circle.glitch.me) (using mobile sensors)
-* Abby,[noise](https://editor.p5js.org/ara526/full/J58YILYpg)
-* Ruyi,[HAHAHA](https://editor.p5js.org/Ruyi_Chen/sketches/KL2k6nTiS)
-* james, [focus drawn](https://editor.p5js.org/carrefinho/sketches/aKdZEJKty)
-* Michael, [Velocity Circles](https://collective-play-3-1.glitch.me/)
+   * Vince, [Expressive Circle](https://expressive-circle.glitch.me) (using mobile sensors)
+   * Abby,[noise](https://editor.p5js.org/ara526/full/J58YILYpg)
+   * Ruyi,[HAHAHA](https://editor.p5js.org/Ruyi_Chen/sketches/KL2k6nTiS)
+   * james, [focus drawn](https://editor.p5js.org/carrefinho/sketches/aKdZEJKty)
+   * Michael, [Velocity Circles](https://collective-play-3-1.glitch.me/)
+   * Peiling, [Bloom](https://glitch.com/edit/#!/bloom-ima)
 
 # Week 2 Class 2
 Please post your sockets glitch project here:
@@ -17,11 +18,11 @@ Please post your sockets glitch project here:
    * Carolyn, [Whiteboard](https://glitch.com/~9-18-assignment)
    * james, [feel the beat 2](https://glitch.com/~feel-the-beat-2)
    * Peiling, [draw-more](https://glitch.com/edit/#!/draw-more)
-* Ethan, [Added user tracking but ML model still doesn't load on Glitch](https://glitch.com/~rockpaperscissors-ml)
-* Vince, [moving-block-2](https://glitch.com/~moving-block-2)
-* Lilian, [drawing](https://glitch.com/~educated-hickory)
-* Abby, [id's are tracked but the squares aren't appearing](https://glitch.com/~atleastitracksusers)
-* Ruyi,[I tried but haven't debugged it yet. Not sure where went wrong.](https://glitch.com/~collectivelay-hw3)
+   * Ethan, [Added user tracking but ML model still doesn't load on Glitch](https://glitch.com/~rockpaperscissors-ml)
+   * Vince, [moving-block-2](https://glitch.com/~moving-block-2)
+   * Lilian, [drawing](https://glitch.com/~educated-hickory)
+   * Abby, [id's are tracked but the squares aren't appearing](https://glitch.com/~atleastitracksusers)
+   * Ruyi,[I tried but haven't debugged it yet. Not sure where went wrong.](https://glitch.com/~collectivelay-hw3)
 
 # Week 2 Class 1
 Please post your sockets glitch project here:
