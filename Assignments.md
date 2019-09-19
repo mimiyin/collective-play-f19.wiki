@@ -26,6 +26,7 @@ Please post your sockets glitch project here:
    * Lilian, [drawing](https://glitch.com/~educated-hickory)
    * Abby, [id's are tracked but the squares aren't appearing](https://glitch.com/~atleastitracksusers)
    * Ruyi,[I tried but haven't debugged it yet. Not sure where went wrong.](https://glitch.com/~collectivelay-hw3)
+   * Zoe, [Glitter Thrower](https://editor.p5js.org/zoejbw/sketches/mGIKxy8qq)
 
 # Week 2 Class 1
 Please post your sockets glitch project here:
