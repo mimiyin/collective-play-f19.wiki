@@ -2,8 +2,8 @@
 Please post your project here:
    * Group 1
       * Peiling, [Output](https://body-beats.glitch.me)
-      * Ruyi,[Output1: bow to cut carrots](https://editor.p5js.org/Ruyi_Chen/sketches/47zB-nyfK)
-             [Output2: squat to take pics](https://editor.p5js.org/Ruyi_Chen/sketches/DKymB1xdR)
+      * Ruyi,  [Output1: bow to cut carrots](https://editor.p5js.org/Ruyi_Chen/sketches/47zB-nyfK)
+             ;  [Output2: squat to take pics](https://editor.p5js.org/Ruyi_Chen/sketches/DKymB1xdR)
       * Person 3
    * Group 2
       * Person 1
