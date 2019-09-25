@@ -13,7 +13,7 @@ Please post your project here:
       * Person 2
       * Person 3
    * Group 4
-      * Person 1
+      * Andri, [Output](https://editor.p5js.org/andrikumar/present/_30wZXSSX)
       * Person 2
       * Person 3
       * Person 4
