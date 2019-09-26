@@ -12,7 +12,7 @@ Please post your project here:
    * Group 3
       * Person 1
       * Wuji, [Output](https://editor.p5js.org/cwj/present/-KhU2bEO1) please open in cellphone, chrome better
-      * Person 3
+      * Abby, [Output in p5](https://editor.p5js.org/ara526/sketches/FImNPw6XY), not-working [using sockets on glitch](https://glitch.com/~outputtest926)
    * Group 4
       * Andri, [Output](https://editor.p5js.org/andrikumar/present/_30wZXSSX)
       * james, [nova fourier](https://editor.p5js.org/carrefinho/sketches/WIp9FM_7i)
