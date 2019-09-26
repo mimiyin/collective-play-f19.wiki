@@ -15,3 +15,5 @@
    * Are they still, move around?
 1. Carefully craft and write-out the instructions you give people. How much do you tell them? What do you let them figure out themselves?
 1. Then ending: How do we know it's over?
+
+### And TEST TEST TEST it on yourselves.
