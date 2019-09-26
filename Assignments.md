@@ -1,3 +1,10 @@
+# Week 4 Class 2
+Make something expressive that is meaningful with sockets.
+   * Group 1
+   * Group 2
+   * Group 3
+   * Group 4
+
 # Week 4 Class 1
 Please post your project here:
    * Group 1
