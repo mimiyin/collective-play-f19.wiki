@@ -16,7 +16,7 @@ Please post your project here:
    * Group 4
       * Andri, [Output](https://editor.p5js.org/andrikumar/present/_30wZXSSX)
       * james, [nova fourier](https://editor.p5js.org/carrefinho/sketches/WIp9FM_7i)
-      * Person 3
+      * Carolyn, [mic](https://glitch.com/~9-25-mic-with-websocket)
       * Person 4
 
 # Week 3 Class 1
