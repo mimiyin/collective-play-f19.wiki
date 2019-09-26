@@ -17,7 +17,7 @@ Please post your project here:
       * Andri, [Output](https://editor.p5js.org/andrikumar/present/_30wZXSSX)
       * james, [nova fourier](https://editor.p5js.org/carrefinho/sketches/WIp9FM_7i)
       * Carolyn, [mic](https://glitch.com/~9-25-mic-with-websocket)
-      * Lilian, [mic output](https://editor.p5js.org/ly1210/full/rVb1uuW0J)
+      * Lilian, [mic output](https://editor.p5js.org/ly1210/sketches/rVb1uuW0J)
 
 # Week 3 Class 1
 Please post your project here:
