@@ -13,7 +13,7 @@ Please post your project here:
       * Person 1
       * Wuji, [Output](https://editor.p5js.org/cwj/present/-KhU2bEO1) please open in cellphone, chrome better
       * Abby, [Output in p5](https://editor.p5js.org/ara526/sketches/FImNPw6XY), not-working [using sockets on glitch](https://glitch.com/~outputtest926)
-* Ethan, [Input](https://apple-cloudberry.glitch.me/)
+      * Ethan, [Input](https://apple-cloudberry.glitch.me/)
    * Group 4
       * Andri, [Output](https://editor.p5js.org/andrikumar/present/_30wZXSSX)
       * james, [nova fourier](https://editor.p5js.org/carrefinho/sketches/WIp9FM_7i)
