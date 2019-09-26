@@ -15,7 +15,7 @@ Please post your project here:
       * Person 3
    * Group 4
       * Andri, [Output](https://editor.p5js.org/andrikumar/present/_30wZXSSX)
-      * Person 2
+      * james, [nova fourier](https://editor.p5js.org/carrefinho/sketches/WIp9FM_7i)
       * Person 3
       * Person 4
 
