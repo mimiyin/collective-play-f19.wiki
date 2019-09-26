@@ -11,7 +11,7 @@ Please post your project here:
       * Michael, [Phone tilt input (Access on phone for input and desktop for output)](https://collective-play-3-2.glitch.me/)
    * Group 3
       * Person 1
-      * Person 2
+      * Wuji, [Output](https://editor.p5js.org/cwj/present/-KhU2bEO1) please open in cellphone, chrome better
       * Person 3
    * Group 4
       * Andri, [Output](https://editor.p5js.org/andrikumar/present/_30wZXSSX)
