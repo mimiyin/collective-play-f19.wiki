@@ -6,9 +6,9 @@ Please post your project here:
              ;  [Output2: squat to take pics](https://editor.p5js.org/Ruyi_Chen/sketches/DKymB1xdR)
       * Person 3
    * Group 2
-      * Person 1
-      * Person 2
-      * Person 3
+      * Zoe, [Mouse Movement Input](https://editor.p5js.org/zoejbw/sketches/tLX6cFg9D)
+      * Robert
+      * Michael
    * Group 3
       * Person 1
       * Person 2
