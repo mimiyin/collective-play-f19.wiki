@@ -22,7 +22,7 @@ Please post your project here:
       * Abby, [Output in p5](https://editor.p5js.org/ara526/sketches/FImNPw6XY), not-working [using sockets on glitch](https://glitch.com/~outputtest926)
       * Ethan, [Input](https://apple-cloudberry.glitch.me/)
    * Group 4
-      * Andri, [Output](https://editor.p5js.org/andrikumar/present/_30wZXSSX)
+      * Andri, [Output](https://editor.p5js.org/andrikumar/sketches/_30wZXSSX)
       * james, [nova fourier](https://editor.p5js.org/carrefinho/sketches/WIp9FM_7i)
       * Carolyn, [mic](https://glitch.com/~9-25-mic-with-websocket)
       * Lilian, [mic output](https://editor.p5js.org/ly1210/sketches/rVb1uuW0J)
