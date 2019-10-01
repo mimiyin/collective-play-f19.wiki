@@ -1,6 +1,6 @@
 # Week 4 Class 2
 Make something expressive that is meaningful with sockets.
-   * Group 1
+   * Group 1, [HENNING](https://glitch.com/edit/#!/henning) by Ruyi, Vince, Peiling
    * Group 2
    * Group 3
    * Group 4, [draw](https://glitch.com/edit/#!/collective-play-micproject)
