@@ -2,7 +2,7 @@
 Post your re-design brief here. Blog post, Google Doc or Google Drive folder are all fine.
    * HENNING
    * Draw
-   * Ingroup
+   * Ingroup(https://docs.google.com/document/d/1_6E7AVv-ge3-labylB4tOK8nD87BJkpyT7HrK2veJSE/edit?usp=sharing)
    * Judge Judy
 
 # Week 4 Class 2
