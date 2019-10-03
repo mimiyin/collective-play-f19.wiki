@@ -1,3 +1,10 @@
+# Week 5 Class 2
+Post your re-design brief here. Blog post, Google Doc or Google Drive folder are all fine.
+   * HENNING
+   * Draw
+   * Ingroup
+   * Judge Judy
+
 # Week 4 Class 2
 Make something expressive that is meaningful with sockets.
    * Group 1, [HENNING](https://glitch.com/edit/#!/henning) by Ruyi, Vince, Peiling
