@@ -1,6 +1,6 @@
 # Week 5 Class 2
 Post your re-design brief here. Blog post, Google Doc or Google Drive folder are all fine.
-   * HENNING
+   * HENNING(https://docs.google.com/document/d/1grjYaBctyyLCuESIbQi61r_AJYQ5jZRogNdyU1EbfY8/edit?usp=sharing)
    * [Draw](https://docs.google.com/document/d/1cOupiP9XytGyRkDPBZEiATDQmOy2Iu67UsGSLhRzsdM/edit?usp=sharing)
    * [Ingroup](https://docs.google.com/document/d/1_6E7AVv-ge3-labylB4tOK8nD87BJkpyT7HrK2veJSE/edit?usp=sharing)
    * [Judge Judy redesign brief](https://docs.google.com/document/d/1cQr8tQMi2dM1t2-9CK1iaBw581Dpi4-N9FjC4hYuziw/edit?usp=sharing)
