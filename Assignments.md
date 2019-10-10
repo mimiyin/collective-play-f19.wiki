@@ -1,3 +1,12 @@
+# Week 6 Class 2
+Post your paired experience here:
+   * Group 1
+   * Group 2
+   * Group 3
+   * Group 4
+   * Group 5
+   * Group 6
+
 # Week 5 Class 2
 Post your re-design brief here. Blog post, Google Doc or Google Drive folder are all fine.
    * [HENNING](https://docs.google.com/document/d/1grjYaBctyyLCuESIbQi61r_AJYQ5jZRogNdyU1EbfY8/edit?usp=sharing)
