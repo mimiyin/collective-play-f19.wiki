@@ -2,7 +2,7 @@
 Post your paired experience here:
    * Group 1 [Tap Tap](https://glitch.com/~tap-tap)
    * Group 2 [Flip Match](https://glitch.com/edit/#!/f-m)
-   * Group 3 [Snake Game] (https://glitch.com/~snake-game-collectiveplay)
+   * Group 3 [Snake Game](https://glitch.com/~snake-game-collectiveplay)
    * Group 4
    * Group 5
    * Group 6
