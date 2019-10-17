@@ -1,7 +1,7 @@
 # Week 6 Class 2
 Post your paired experience here:
    * Group 1 [Tap Tap](https://glitch.com/~tap-tap)
-   * Group 2 [Flip Match](https://glitch.com/edit/#!/f-m)
+   * Zoe and Peiling [Flip Match](https://glitch.com/edit/#!/f-m)
    * Group 3 [Snake Game](https://glitch.com/~snake-game-collectiveplay)
    * Andri and Abby [Storytelling](https://glitch.com/~storytelling)
    * Lilian and James [ouija-dating](https://glitch.com/~ouija-dating)
