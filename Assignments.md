@@ -1,7 +1,7 @@
 # Week 6 Class 2
 Post your paired experience here:
    * Group 1 [Tap Tap](https://glitch.com/~tap-tap)
-   * Group 2
+   * Group 2 [Flip Match](https://glitch.com/edit/#!/f-m)
    * Group 3
    * Group 4
    * Group 5
