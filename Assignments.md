@@ -5,7 +5,7 @@ Post your paired experience here:
    * Group 3 [Snake Game](https://glitch.com/~snake-game-collectiveplay)
    * Andri and Abby [Storytelling](https://glitch.com/~storytelling)
    * Lilian and James [ouija-dating](https://glitch.com/~ouija-dating)
-   * Group 6 [Love Maze](https://glitch.com/~leaf-iris)
+   * Group 6 [Love Maze](https://glitch.com/~love-maze) - [Local Code w/ Arduino](https://glitch.com/edit/#!/love-maze-local)
 
 # Week 5 Class 2
 Post your re-design brief here. Blog post, Google Doc or Google Drive folder are all fine.
