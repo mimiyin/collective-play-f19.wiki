@@ -1,18 +1,18 @@
 # Week 6 Class 2
 Post your paired experience here:
-   * Group 1 [Tap Tap](https://glitch.com/~tap-tap)
+   * Vince and Michael [Tap Tap](https://glitch.com/~tap-tap)
    * Zoe and Peiling [Flip Match](https://glitch.com/edit/#!/f-m)
-   * Group 3 [Snake Game](https://glitch.com/~snake-game-collectiveplay)
+   * Carolyn and Wuji [Snake Game](https://glitch.com/~snake-game-collectiveplay)
    * Andri and Abby [Storytelling](https://glitch.com/~storytelling)
    * Lilian and James [ouija-dating](https://glitch.com/~ouija-dating)
-   * Group 6 [Love Maze](https://glitch.com/~love-maze) - [Local Code w/ Arduino](https://glitch.com/edit/#!/love-maze-local)
+   * Ethan, Ruyi and Robert [Love Maze](https://glitch.com/~love-maze) - [Local Code w/ Arduino](https://glitch.com/edit/#!/love-maze-local)
 
 # Week 5 Class 2
 Post your re-design brief here. Blog post, Google Doc or Google Drive folder are all fine.
-   * [HENNING](https://docs.google.com/document/d/1grjYaBctyyLCuESIbQi61r_AJYQ5jZRogNdyU1EbfY8/edit?usp=sharing)
-   * [Draw](https://docs.google.com/document/d/1cOupiP9XytGyRkDPBZEiATDQmOy2Iu67UsGSLhRzsdM/edit?usp=sharing)
-   * [Ingroup](https://docs.google.com/document/d/1_6E7AVv-ge3-labylB4tOK8nD87BJkpyT7HrK2veJSE/edit?usp=sharing)
-   * [Judge Judy redesign brief](https://docs.google.com/document/d/1cQr8tQMi2dM1t2-9CK1iaBw581Dpi4-N9FjC4hYuziw/edit?usp=sharing)
+   * Peiling Vince Ruyi[HENNING](https://docs.google.com/document/d/1grjYaBctyyLCuESIbQi61r_AJYQ5jZRogNdyU1EbfY8/edit?usp=sharing)
+   * Carolyn Andri Lillian James[Draw](https://docs.google.com/document/d/1cOupiP9XytGyRkDPBZEiATDQmOy2Iu67UsGSLhRzsdM/edit?usp=sharing)
+   * Abby Ethan Wuji[Ingroup](https://docs.google.com/document/d/1_6E7AVv-ge3-labylB4tOK8nD87BJkpyT7HrK2veJSE/edit?usp=sharing)
+   * Zoe Michael Robert[Judge Judy redesign brief](https://docs.google.com/document/d/1cQr8tQMi2dM1t2-9CK1iaBw581Dpi4-N9FjC4hYuziw/edit?usp=sharing)
 
 # Week 4 Class 2
 Make something expressive that is meaningful with sockets.
