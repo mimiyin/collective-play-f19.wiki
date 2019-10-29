@@ -30,8 +30,7 @@
 
 * Does something bad need to happen to someone else in order for you to advance in the line? (e.g. organ transplant, death row)
 
-* Do some people get to make more significant contributions than others?
-   * Does it matter to you whether you got to make a significant contribution?
+* Do some people get to make more significant contributions than others? * Does it matter to you whether you got to make a significant contribution?
 
 * Are there "legal" ways to cut the line? (e.g. Fast past, 1st class boarding)
    * Do the people with special access freeze the regular line? 
