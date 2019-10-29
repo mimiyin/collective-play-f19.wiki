@@ -20,8 +20,7 @@
    * Is the line visible but illegible? (e.g. Getting on the subway.)
 
 * Is there time pressure?
-   * Is there variation in the amount of time each person takes?
-   * Or is there a time limit?
+   * Is there variation in the amount of time each person takes? OR Is there a time limit?
    * Are you able to think ahead (strategize) or are you always in the moment?
 
 * Is it possible for you to have chosen "the wrong line?" (e.g. supermarket checkout)
@@ -30,7 +29,7 @@
 
 * Does something bad need to happen to someone else in order for you to advance in the line? (e.g. organ transplant, death row)
 
-* Do some people get to make more significant contributions than others? * Does it matter to you whether you got to make a significant contribution?
+* Do some people get to make more significant contributions than others? Does it matter to you whether you got to make a significant contribution?
 
 * Are there "legal" ways to cut the line? (e.g. Fast past, 1st class boarding)
    * Do the people with special access freeze the regular line? 
