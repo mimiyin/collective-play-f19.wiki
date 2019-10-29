@@ -1,4 +1,4 @@
-# Week 9 Class 2: Play-test a draft of your queuing project.
+# Week 9 Class 2: Draft of queuing project.
    * Post code here if you are using code.
 
 # Week 6 Class 2
