@@ -17,7 +17,7 @@
 * Are you able to pay attention to other people while worrying about when it's going to be your turn (e.g. taking turns public speaking)?
 
 * Is the line visible or invisible? (e.g. Ordering coffee versus waiting on hold for customer support.)
-   * Is the line visible but illegible? (e.g. Getting on the subway.)
+* Is the line visible but illegible? (e.g. Getting on the subway.)
 
 * Is there time pressure?
    * Is there variation in the amount of time each person takes? OR Is there a time limit?
