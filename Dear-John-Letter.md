@@ -1,0 +1,1 @@
+Dear John, I want a moment of relief from you. You’ve done horrible things for our kid. He went to the restroom repeatedly to cry. Why did he have to move out? He suffered your anger for years. Angry emoji. In your dark past, you suck. But I will go. Divorce you! Yours, Jane. P.S. Goodbye forever. Love
