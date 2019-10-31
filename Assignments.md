@@ -1,5 +1,7 @@
 # Week 9 Class 2: Draft of queuing project.
    * Zoe, James, Wuji [Human Markov Chain](https://glitch.com/~human-markov-chain)
+*  [spaceship](https://docs.google.com/document/d/1IvlH9EW5r9b-29QpE73z3QQKHF3PndT4stV4HHTIyRw/edit?usp=sharing)
+
 
 # Week 6 Class 2
 Post your paired experience here:
