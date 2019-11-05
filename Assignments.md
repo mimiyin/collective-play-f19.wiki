@@ -1,6 +1,8 @@
 # Week 10 Queuing project.
 * Zoe, James, Wuji [Plot Twist](https://glitch.com/~plottwist), [Plot Twist 2](https://glitch.com/~plottwist2) - [Results](https://github.com/mimiyin/collective-play-f19/wiki/Plot-Twist-Results)
 * Michael, Ruyi, Carolyn [Fishy Telephone](https://glitch.com/~fishy-telephone)
+  * [Group 1](https://fishy-telephone.glitch.me/input)
+  * [Group 2](https://giant-cuckoo.glitch.me/input)
 * Vince, Robert, Lilian, Abby [Categories](https://queee.glitch.me)
 * Andri, Peiling, Ethan, [SpaceShip](https://glitch.com/edit/#!/escape-to-mars?path=README.md:1:0)
 # Week 9 Class 2: Draft of queuing project.
