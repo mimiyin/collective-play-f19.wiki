@@ -1,5 +1,5 @@
 # Week 10 Queuing project.
-* Zoe, James, Wuji [Plot Twist](https://glitch.com/~plottwist)
+* Zoe, James, Wuji [Plot Twist](https://glitch.com/~plottwist), [Plot Twist 2](https://glitch.com/~plottwist2)
 * Michael, Ruyi, Carolyn [Fishy Telephone](https://glitch.com/~fishy-telephone)
 * Vince, Robert, Lilian, Abby [Categories](https://queee.glitch.me)
 # Week 9 Class 2: Draft of queuing project.
