@@ -3,7 +3,7 @@
 * Michael, Ruyi, Carolyn [Fishy Telephone](https://glitch.com/~fishy-telephone)
   * [Group 1](https://fishy-telephone.glitch.me/input)
   * [Group 2](https://giant-cuckoo.glitch.me/input)
-* Vince, Robert, Lilian, Abby [Categories](https://queee.glitch.me) [list of submissions](https://docs.google.com/document/d/1fmRgACdOK6gn_kEdOcX2VGMdYsoctXH8rqCZbbi2oRo/edit?usp=sharing)
+* Vince, Robert, Lilian, Abby [Categories](https://queee.glitch.me), [list of submissions](https://docs.google.com/document/d/1fmRgACdOK6gn_kEdOcX2VGMdYsoctXH8rqCZbbi2oRo/edit?usp=sharing)
 * Andri, Peiling, Ethan, [SpaceShip](https://glitch.com/edit/#!/escape-to-mars?path=README.md:1:0)
 # Week 9 Class 2: Draft of queuing project.
    * Zoe, James, Wuji [Human Markov Chain 3](https://glitch.com/~human-markov-chain-3), [5](https://glitch.com/~human-markov-chain-5), [10](https://glitch.com/~human-markov-chain-10) - [Results](https://github.com/mimiyin/collective-play-f19/wiki/Plot-Twist-Results)
