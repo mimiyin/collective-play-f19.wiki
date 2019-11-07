@@ -1,6 +1,6 @@
 # Week 10 Queuing project.
 * Zoe, James, Wuji [Plot Twist](https://glitch.com/~plottwist), [Plot Twist 2](https://glitch.com/~plottwist2) - [Results](https://github.com/mimiyin/collective-play-f19/wiki/Plot-Twist-Results)
-* Michael, Ruyi, Carolyn [Fishy Telephone](https://glitch.com/~fishy-telephone)
+* Michael, Ruyi, Carolyn [Fishy Telephone](https://glitch.com/~fishy-telephone) | [Output-Bunny](https://github.com/mimiyin/collective-play-f19/issues/3) | [Output - Mouse](https://github.com/mimiyin/collective-play-f19/issues/4)
   * [Group 1](https://fishy-telephone.glitch.me/input)
   * [Group 2](https://giant-cuckoo.glitch.me/input)
 * Vince, Robert, Lilian, Abby [Categories](https://queee.glitch.me), [list of submissions](https://docs.google.com/document/d/1fmRgACdOK6gn_kEdOcX2VGMdYsoctXH8rqCZbbi2oRo/edit?usp=sharing)
