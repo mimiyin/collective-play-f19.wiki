@@ -9,6 +9,9 @@
 * Is this an example of tragedy of the commons?
 
 ***
+
+### When designing your experience...
+
 * What are you asking people to do?
 * How are you asking them?
 * When are you asking them?
