@@ -7,3 +7,12 @@
 * When does the group divide into 2 parts?
 * Do individuals trust the group?
 * Is this an example of tragedy of the commons?
+
+***
+* What are you asking people to do?
+* How are you asking them?
+* When are you asking them?
+* Is it a hard ask or an easy ask?
+* What methods will you use to get them to say yes?
+* What choices do they have available to them to participate?
+* What roles do people take on in the group?
