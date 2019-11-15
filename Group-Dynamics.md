@@ -16,7 +16,7 @@
 * How are you asking them?
 * When are you asking them?
 * Is it a hard ask or an easy ask?
-* When do people realize they are participating? Before? During? After? Never?
+* When do people realize they are participating / have participated? Before? During? After? Never?
 * What methods will you use to get them to say yes?
 * What choices do they have available to them to participate?
 * What roles do people take on in the group?
