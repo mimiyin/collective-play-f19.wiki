@@ -1,5 +1,6 @@
 # Week 12 Analog Assignment
-   * Post your documentation here
+   * Andri, Carolyn, [analog documentation](https://docs.google.com/document/d/1jMtcLM8Iyq4Gz7BRY3Oy6bGdb0mMF5qN2a0RB7MmWU/edit?usp=sharing)
+
 
 # Week 10 Queuing project.
 * Zoe, James, Wuji [Plot Twist](https://glitch.com/~plottwist), [Plot Twist 2](https://glitch.com/~plottwist2) - [Results](https://github.com/mimiyin/collective-play-f19/wiki/Plot-Twist-Results)
