@@ -1,6 +1,7 @@
 # Week 12 Analog Assignment
    * Andri, Carolyn, [analog documentation](https://docs.google.com/document/d/1jMtcLM8Iyq4Gz7BRY3O-y6bGdb0mMF5qN2a0RB7MmWU/edit?usp=sharing)
-*Abby, Lilian, Ethan [documentation](https://docs.google.com/presentation/d/1JvDKVBqQr0lk6WkCzIgWERtPFRVs1NYj4Re4KuBA7Bo/edit?usp=sharing)
+
+* Abby, Lilian, Ethan [documentation](https://docs.google.com/presentation/d/1JvDKVBqQr0lk6WkCzIgWERtPFRVs1NYj4Re4KuBA7Bo/edit?usp=sharing)
 
 
 # Week 10 Queuing project.
