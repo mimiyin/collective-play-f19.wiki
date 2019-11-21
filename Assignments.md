@@ -3,7 +3,7 @@
 
 * Abby, Lilian, Ethan [documentation](https://docs.google.com/presentation/d/1JvDKVBqQr0lk6WkCzIgWERtPFRVs1NYj4Re4KuBA7Bo/edit?usp=sharing)
 
-* Zoe, Robert, Michael - [Collective Clay, Math Problems](https://drive.google.com/open?id=1_HI6BKLBiv9bOkafWVggownuGwmR1PCf)
+* Zoe, Robert, Michael - [Collective Clay, Math Problems](https://drive.google.com/open?id=1_HI6BKLBiv9bOkafWVggownuGwmR1PCf), Happy Birthday Ethan
 
 # Week 10 Queuing project.
 * Zoe, James, Wuji [Plot Twist](https://glitch.com/~plottwist), [Plot Twist 2](https://glitch.com/~plottwist2) - [Results](https://github.com/mimiyin/collective-play-f19/wiki/Plot-Twist-Results)
