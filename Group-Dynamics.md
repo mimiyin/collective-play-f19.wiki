@@ -7,6 +7,7 @@
 * When does the group divide into 2 parts?
 * Do individuals trust the group?
 * Is this an example of tragedy of the commons?
+* Is anyone left out, left behind?
 
 ***
 
