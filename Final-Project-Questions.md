@@ -1,3 +1,5 @@
+### Brainstorm your way to an idea. Don't brainstorm ideas.
+
 1. What dynamics do you want to explore further?
    * [Expressive and Meaningful](https://github.com/mimiyin/collective-play-f19/wiki/Questions)
    * [Paired Experiences](https://github.com/mimiyin/collective-play-f19/wiki/Paired-Experiences)
