@@ -1,5 +1,5 @@
 # Week 13 User Testing
-   * Andri, Carolyn, [drive](https://drive.google.com/open?id=176_YNGTt1oD3KGlsKrJthGD-uQoL8UAF), [google form](https://forms.gle/xk5PSsLf4VnNXrUi8)
+   * Andri, Carolyn, [drive](https://drive.google.com/open?id=176_YNGTt1oD3KGlsKrJthGD-uQoL8UAF), [google form](https://forms.gle/xk5PSsLf4VnNXrUi8) https://docs.google.com/presentation/d/1RDr-h3XrZu4uUsZE3c7z1T1jXjGMEjA61wZlqkMVqFQ/edit?usp=sharing
 # Week 12 Analog Assignment
    * Andri, Carolyn, [analog documentation](https://docs.google.com/document/d/1jMtcLM8Iyq4Gz7BRY3O-y6bGdb0mMF5qN2a0RB7MmWU/edit?usp=sharing)
 
