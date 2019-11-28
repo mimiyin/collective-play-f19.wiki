@@ -12,7 +12,7 @@ https://docs.google.com/spreadsheets/d/1q66buuighH22DEEQblIeod9XsQBs9HNtUnQeAqR7
 
 * Zoe, Robert, Michael - [Collective Clay, Math Problems, Happy Birthday Ethan!](https://drive.google.com/drive/folders/1_HI6BKLBiv9bOkafWVggownuGwmR1PCf?usp=sharing)
 
-* Peiling，Ruyi - [Documentation](https://drive.google.com/drive/folders/1oEu3_E9vBhTh7t6x0C2b4CL1l6u-vC4b?usp=sharing)
+* Peiling, Ruyi - [Documentation](https://drive.google.com/drive/folders/1oEu3_E9vBhTh7t6x0C2b4CL1l6u-vC4b?usp=sharing)
 
 
 # Week 10 Queuing project.
