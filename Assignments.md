@@ -8,6 +8,7 @@
  * Abby, Ethan, Lilian [documentation](https://drive.google.com/drive/folders/1uaP_tKNEE9zqLZie9_ZfnB_LLKtJFDK5?usp=sharing)
  * Vince [Documentation](https://docs.google.com/document/d/1HDj6GNw0HNpUTy8ugDIEpcPt4ujsPoNM13qtOhA3f0Q/edit?usp=sharing)
  * Peiling & Ruyi  [User Testing Documentation](https://docs.google.com/document/d/1kZT5XqlRp7oCNCvy_xfxpRp_wEJcIjyKTpwR8ejp0nY/edit)
+ * James & Wuji [documentation](https://drive.google.com/drive/folders/1OExx82BdlcPEb63rg0RsJG68OzgAdBqi?usp=sharing)
 
 
 # Week 12 Analog Assignment
