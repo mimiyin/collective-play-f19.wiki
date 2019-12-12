@@ -2,6 +2,7 @@
    * Andri, Carolyn [open first](https://nostalgia-app.glitch.me/explore/)       [open second](https://nostalgia-app.glitch.me/input/)
 (https://docs.google.com/presentation/d/1kPpoY9QfZtcspPJae1P3tVfL_vzatNYpFaepzS9BT4w/edit?usp=sharing)
 * Vince [group1](http://10.20.53.143:8000/group1) [group2](http://10.20.53.143:8000/group2)
+* Ruyi and Peiling: [Host](https://balloon-game.glitch.me/host), [Player](https://balloon-game.glitch.me), documentation to be updated.
 
 # Week 13 User Testing
   * Andri, Carolyn, [drive](https://drive.google.com/drive/folders/176_YNGTt1oD3KGlsKrJthGD-uQoL8UAF?usp=sharing), [google form](https://forms.gle/xk5PSsLf4VnNXrUi8) https://docs.google.com/presentation/d/1RDr-h3XrZu4uUsZE3c7z1T1jXjGMEjA61wZlqkMVqFQ/edit?usp=sharing
