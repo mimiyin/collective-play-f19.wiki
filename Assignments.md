@@ -4,7 +4,7 @@
    * Andri, Carolyn [open first](https://nostalgia-app.glitch.me/explore/)       [open second](https://nostalgia-app.glitch.me/input/)
 (https://docs.google.com/presentation/d/1kPpoY9QfZtcspPJae1P3tVfL_vzatNYpFaepzS9BT4w/edit?usp=sharing)
 * Vince [group1](http://10.20.53.143:8000/group1) [group2](http://10.20.53.143:8000/group2)
-* Ruyi and Peiling: [Host](https://balloon-game.glitch.me/host), [Player](https://balloon-game.glitch.me), [Glitch Development](https://glitch.com/~balloon-game).
+* Ruyi and Peiling: [Host](https://balloon-game.glitch.me/host), [Player](https://balloon-game.glitch.me), [Glitch Development](https://glitch.com/~balloon-game), [Github](https://github.com/peilingjiang/ima-courses/tree/f19/f19-collective-play/balloon).
 * wuji and james [team-a](http://coldwar.glitch.me/team-a/), [team-b](http://coldwar.glitch.me/team-b/)
 
 # Week 13 User Testing
