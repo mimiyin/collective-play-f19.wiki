@@ -6,7 +6,7 @@
 * Vince [group1](http://10.20.53.143:8000/group1) [group2](http://10.20.53.143:8000/group2)
 * Ruyi and Peiling: [Host](https://balloon-game.glitch.me/host), [Player](https://balloon-game.glitch.me), [Glitch Development](https://glitch.com/~balloon-game), [Github](https://github.com/peilingjiang/ima-courses/tree/f19/f19-collective-play/balloon).
 * wuji and james [team-a](http://coldwar.glitch.me/team-a/), [team-b](http://coldwar.glitch.me/team-b/)
-* Robert, Zoe ,and Michael [input](https://love-first-sight.glitch.me/input), [output](https://love-first-sight.glitch.me/output)
+* Robert, Zoe, and Michael [input](https://love-first-sight.glitch.me/input), [output](https://love-first-sight.glitch.me/output)
 
 # Week 13 User Testing
   * Andri, Carolyn, [drive](https://drive.google.com/drive/folders/176_YNGTt1oD3KGlsKrJthGD-uQoL8UAF?usp=sharing), [google form](https://forms.gle/xk5PSsLf4VnNXrUi8) https://docs.google.com/presentation/d/1RDr-h3XrZu4uUsZE3c7z1T1jXjGMEjA61wZlqkMVqFQ/edit?usp=sharing
@@ -15,7 +15,7 @@
  * Vince [Documentation](https://docs.google.com/document/d/1HDj6GNw0HNpUTy8ugDIEpcPt4ujsPoNM13qtOhA3f0Q/edit?usp=sharing)
  * Peiling & Ruyi  [User Testing Documentation](https://docs.google.com/document/d/1kZT5XqlRp7oCNCvy_xfxpRp_wEJcIjyKTpwR8ejp0nY/edit)
  * James & Wuji [documentation](https://drive.google.com/drive/folders/1OExx82BdlcPEb63rg0RsJG68OzgAdBqi?usp=sharing)
-
+* Robert, Zoe, and Michael [documentation](https://docs.google.com/document/d/1bSzb9S2ah56f5_GYOW7BSCjsRwUjiA5XkTgshWsrO98/edit?usp=sharing)
 
 # Week 12 Analog Assignment
    * Andri, Carolyn, [analog documentation](https://docs.google.com/document/d/1jMtcLM8Iyq4Gz7BRY3O-y6bGdb0mMF5qN2a0RB7MmWU/edit?usp=sharing)
