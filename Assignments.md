@@ -4,7 +4,7 @@
    * Andri, Carolyn [open first](https://nostalgia-app.glitch.me/explore/)       [open second](https://nostalgia-app.glitch.me/input/)
 (https://docs.google.com/presentation/d/1kPpoY9QfZtcspPJae1P3tVfL_vzatNYpFaepzS9BT4w/edit?usp=sharing)
 * Vince [group1](http://10.20.53.143:8000/group1) [group2](http://10.20.53.143:8000/group2)
-* Ruyi and Peiling: [Host](https://balloon-game.glitch.me/host), [Player](https://balloon-game.glitch.me), [Glitch Development](https://glitch.com/~balloon-game), [Github](https://github.com/peilingjiang/ima-courses/tree/f19/f19-collective-play/balloon).
+* Ruyi and Peiling: [Host](https://balloon-game.glitch.me/host), [Player](https://balloon-game.glitch.me), [Glitch Development](https://glitch.com/~balloon-game), [Github](https://github.com/peilingjiang/balloon), [Documentation](https://docs.google.com/document/d/1kZT5XqlRp7oCNCvy_xfxpRp_wEJcIjyKTpwR8ejp0nY/edit).
 * wuji and james [team-a](http://coldwar.glitch.me/team-a/), [team-b](http://coldwar.glitch.me/team-b/)
 * Robert, Zoe, and Michael [input](https://love-first-sight.glitch.me/input), [output](https://love-first-sight.glitch.me/output)
 
