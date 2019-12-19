@@ -15,7 +15,6 @@
  * Abby, Ethan, Lilian [documentation](https://drive.google.com/drive/folders/1uaP_tKNEE9zqLZie9_ZfnB_LLKtJFDK5?usp=sharing)
  * Vince [Documentation](https://docs.google.com/document/d/1HDj6GNw0HNpUTy8ugDIEpcPt4ujsPoNM13qtOhA3f0Q/edit?usp=sharing)
  * Peiling & Ruyi  [User Testing Documentation](https://docs.google.com/document/d/1kZT5XqlRp7oCNCvy_xfxpRp_wEJcIjyKTpwR8ejp0nY/edit)
- * James & Wuji [documentation](https://drive.google.com/drive/folders/1OExx82BdlcPEb63rg0RsJG68OzgAdBqi?usp=sharing)
 * Robert, Zoe, and Michael [documentation](https://docs.google.com/document/d/1bSzb9S2ah56f5_GYOW7BSCjsRwUjiA5XkTgshWsrO98/edit?usp=sharing)
 
 # Week 12 Analog Assignment
@@ -27,6 +26,7 @@
 
 * Peiling, Ruyi - [Documentation](https://drive.google.com/drive/folders/1oEu3_E9vBhTh7t6x0C2b4CL1l6u-vC4b?usp=sharing)
 
+* James & Wuji [documentation](https://drive.google.com/drive/folders/1OExx82BdlcPEb63rg0RsJG68OzgAdBqi?usp=sharing)
 
 # Week 10 Queuing project.
 * Zoe, James, Wuji [Plot Twist](https://glitch.com/~plottwist), [Plot Twist 2](https://glitch.com/~plottwist2) - [Results](https://github.com/mimiyin/collective-play-f19/wiki/Plot-Twist-Results)
