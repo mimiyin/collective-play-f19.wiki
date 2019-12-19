@@ -16,6 +16,7 @@
  * Vince [Documentation](https://docs.google.com/document/d/1HDj6GNw0HNpUTy8ugDIEpcPt4ujsPoNM13qtOhA3f0Q/edit?usp=sharing)
  * Peiling & Ruyi  [User Testing Documentation](https://docs.google.com/document/d/1kZT5XqlRp7oCNCvy_xfxpRp_wEJcIjyKTpwR8ejp0nY/edit)
 * Robert, Zoe, and Michael [documentation](https://docs.google.com/document/d/1bSzb9S2ah56f5_GYOW7BSCjsRwUjiA5XkTgshWsrO98/edit?usp=sharing)
+ * wuji & james [documentation](https://docs.google.com/document/d/1mVYQ2sUSBqvF9F8a1cYhqqg9thKZ6fPMiD5uxrllKq4/edit?usp=sharing)
 
 # Week 12 Analog Assignment
    * Andri, Carolyn, [analog documentation](https://docs.google.com/document/d/1jMtcLM8Iyq4Gz7BRY3O-y6bGdb0mMF5qN2a0RB7MmWU/edit?usp=sharing)
