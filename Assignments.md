@@ -6,7 +6,7 @@
 * Vince [Line Up (v1: nickname)](https://glitch.com/~lineup-1) [Line Up (v2: laptop)](https://glitch.com/~lineup-2) [Documentation](https://docs.google.com/document/d/1HDj6GNw0HNpUTy8ugDIEpcPt4ujsPoNM13qtOhA3f0Q/edit?usp=sharing)
 * Ruyi and Peiling: [[Host](https://balloon-game.glitch.me/host), [Player](https://balloon-game.glitch.me)] [Glitch Development](https://glitch.com/~balloon-game), [Github](https://github.com/peilingjiang/balloon), [Written Documentation](https://docs.google.com/document/d/1kZT5XqlRp7oCNCvy_xfxpRp_wEJcIjyKTpwR8ejp0nY/edit), [Video Documentation](https://drive.google.com/drive/folders/1cjD6d53otkpHfebBN8L3K-_Yv-Izj_51?usp=sharing).
 * wuji and james [team-a](http://coldwar.glitch.me/team-a/), [team-b](http://coldwar.glitch.me/team-b/), [Code](https://glitch.com/~coldwar), [Documentation](https://docs.google.com/document/d/100GgCHHcq6iNkRd6c75TaxxtXD0fu0UFqKLsSXONjDc/edit?usp=sharing)
-* Robert, Zoe, and Michael [input](https://love-first-sight.glitch.me/input), [output](https://love-first-sight.glitch.me/output)
+* Robert, Zoe, and Michael [input](https://love-first-sight.glitch.me/input), [output](https://love-first-sight.glitch.me/output),
 [FINAL DOCUMENTATION](https://docs.google.com/document/d/10EJkyHF0NMnJ_zM2hgw9oJO5WikOCh3Orfcqjy7b-pk/edit)
 * Abby, Ethan, Lilian [question time: code](https://glitch.com/~question-time)
 
@@ -16,7 +16,7 @@
  * Abby, Ethan, Lilian [documentation](https://drive.google.com/drive/folders/1uaP_tKNEE9zqLZie9_ZfnB_LLKtJFDK5?usp=sharing)
  * Vince [Documentation](https://docs.google.com/document/d/1HDj6GNw0HNpUTy8ugDIEpcPt4ujsPoNM13qtOhA3f0Q/edit?usp=sharing)
  * Peiling & Ruyi  [User Testing Documentation](https://docs.google.com/document/d/1kZT5XqlRp7oCNCvy_xfxpRp_wEJcIjyKTpwR8ejp0nY/edit)
-* Robert, Zoe, and Michael [documentation](https://docs.google.com/document/d/1bSzb9S2ah56f5_GYOW7BSCjsRwUjiA5XkTgshWsrO98/edit?usp=sharing)
+* Robert, Zoe, and Michael [documentation](https://docs.google.com/document/d/1bSzb9S2ah56f5_GYOW7BSCjsRwUjiA5XkTgshWsrO98/edit?usp=sharing),
 [FINAL DOCUMENTATION](https://docs.google.com/document/d/10EJkyHF0NMnJ_zM2hgw9oJO5WikOCh3Orfcqjy7b-pk/edit)
  * wuji & james [documentation](https://docs.google.com/document/d/1mVYQ2sUSBqvF9F8a1cYhqqg9thKZ6fPMiD5uxrllKq4/edit?usp=sharing)
 
